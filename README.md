@@ -1,5 +1,7 @@
 # PlushSource MCP and open plush manufacturer list
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quickman924-plushsource-mcp-5963453f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quickman924-plushsource-mcp-5963453f)
+
 [![quickman924/plushsource-mcp MCP server](https://glama.ai/mcp/servers/quickman924/plushsource-mcp/badges/score.svg)](https://glama.ai/mcp/servers/quickman924/plushsource-mcp)
 [![HOL verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dquickman924%252Fplushsource%26metric%3Dverified)](https://hol.org/registry/plugins/quickman924%2Fplushsource)
 
